@@ -52,3 +52,4 @@ MSI Roofings ERP centralizes raw coil inventory, production batching, dispatch q
 
 1. **Desktop GUI (`ui.Login` -> `ui.Dashboard`)**: Primary Java Swing ERP application with role-based sidebar navigation, KPI summary cards, live clock, and notification menu.
 2. **CLI Utility (`app.Main` -> `service.StockManagement`)**: Lightweight console menu for quick stock addition, dispatch, and viewing.
+

@@ -150,3 +150,4 @@ Based on SQL statements in `dao.*` and `ui.*`, the application interacts with th
 2. **Connection Pooling:** DAOs currently open and close a fresh `DriverManager.getConnection(...)` per operation. Introducing a lightweight pool (e.g., HikariCP) would reduce connection overhead on dashboard refreshes.
 3. **Background Workers for UI Queries:** `Dashboard.loadDashboardStatistics()` runs SQL queries on the Swing EDT; offloading queries via `SwingWorker` would keep the UI responsive under slower database connections.
 4. **True PDF Generation:** `PDFExporter` currently writes plain text to a `.pdf` filename as an initial stub; integrating a library such as Apache PDFBox or OpenPDF would produce valid binary PDF reports.
+
