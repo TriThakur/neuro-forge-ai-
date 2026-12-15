@@ -2,12 +2,22 @@
 
 Desktop ERP & inventory management application built with Java Swing and MySQL (JDBC).
 
+## Documentation
+
+- [Project Overview (Problem & Solution)](docs/PROJECT_OVERVIEW.md)
+- [Implementation Guide](docs/IMPLEMENTATION.md)
+- [System Architecture](docs/ARCHITECTURE.md)
+
 ## Project Structure
 
 ```text
 .
 ├── assets/
 │   └── icons/               # Dashboard & card PNG icons
+├── docs/
+│   ├── PROJECT_OVERVIEW.md  # Problem statement, solution & roles
+│   ├── IMPLEMENTATION.md    # Modules, workflows & build guide
+│   └── ARCHITECTURE.md      # Layered design & database schema
 ├── lib/
 │   └── mysql-connector-j-9.7.0.jar
 ├── src/
