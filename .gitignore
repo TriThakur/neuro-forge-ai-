@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Compiled Java bytecode & build outputs
+*.class
+out/
+build/
+bin/
+target/
+
+# JVM crash logs & runtime logs
+hs_err_pid*.log
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
